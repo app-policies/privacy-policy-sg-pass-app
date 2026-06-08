@@ -57,7 +57,7 @@ Google Mobile Ads では、広告配信、広告効果測定、不正防止な�
   - Google プライバシーポリシー: https://policies.google.com/privacy
   - Google 広告に関する説明: https://policies.google.com/technologies/ads
 - RevenueCat
-  - RevenueCat Privacy Policy: https://www.revenuecat.com/privacy/
+  - RevenueCat プライバシーポリシー: https://www.revenuecat.com/privacy/
 - Apple が提供する App Store、アプリ内課金、クラッシュログ、診断関連サービス
   - Apple プライバシーポリシー: https://www.apple.com/legal/privacy/
 
