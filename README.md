@@ -1,43 +1,84 @@
-# Privacy Policy
+# セキュマネPass プライバシーポリシー
 
-Effective date: 2026-06-08
+最終更新日: 2026年6月8日
 
-Passmate provides セキュマネPass as an ad-supported mobile application with optional in-app purchase.
+セキュマネPass（以下「本アプリ」）は、情報セキュリティマネジメント試験の学習機能、広告表示、アプリ内課金の提供のために、端末上の学習履歴および外部サービスが提供する識別子等を利用する場合があります。
 
-## Information We Collect
+本アプリは、ログインやアカウント作成を必要としません。
 
-The app does not require account registration and does not collect names, postal addresses, phone numbers, email addresses, contacts, or precise location information.
+## 収集する情報
 
-Learning progress, answer history, bookmarked questions, and app preferences are stored locally on the user's device.
+本アプリでは、以下の情報を取り扱う場合があります。
 
-## Third-Party Services
+- 学習履歴、回答履歴、正誤履歴、苦手問題、連続学習日数など、アプリ内で保存される学習データ
+- アプリの設定情報
+- 広告配信や広告効果測定に必要な識別子
+- アプリ内課金の購入状態を管理するために必要な情報
+- クラッシュ、不具合、利用状況の把握に必要な技術情報
 
-The app may use the following third-party services:
+本アプリは、氏名、住所、電話番号、メールアドレス、連絡先、正確な位置情報を、アカウント情報として独自に取得しません。
 
-- Google Mobile Ads for banner, interstitial, and rewarded ads
-- RevenueCat for managing in-app purchases
-- Apple services for App Store purchases, crash logs, and review-related diagnostics
+## 利用目的
 
-These services may collect device identifiers, purchase information, crash information, diagnostics, and ad-related data according to their own privacy policies.
+取得または保存される情報は、以下の目的で利用します。
 
-## In-App Purchase
+- 問題演習、復習、学習進捗表示の提供
+- 誤答優先学習、苦手問題、連続学習日数などの学習機能の提供
+- 広告表示およびリワード広告による問題追加解放
+- アプリ内課金の購入状態の確認、復元、管理
+- 不具合調査、品質改善、クラッシュ解析
+- 不正利用の防止およびサービスの安定運用
 
-The app offers a non-consumable in-app purchase to unlock premium features such as all questions, detailed explanations, and ad removal. Purchase processing is handled by Apple and RevenueCat.
+## 学習データの保存
 
-## Advertising
+学習履歴、回答履歴、苦手問題、連続学習日数などの学習データは、原則として利用者の端末内に保存されます。
 
-The app displays ads through Google Mobile Ads. Rewarded ads are optional and are used to unlock additional practice questions.
+本アプリは、学習履歴を管理するための独自アカウントサーバーを運営していません。端末の削除、アプリの削除、端末変更などにより、端末内の学習データが失われる場合があります。
 
-## Data Storage
+## 広告について
 
-Learning data is stored on the device. The app does not operate its own user account server.
+本アプリでは、Google Mobile Ads を利用して、バナー広告、インタースティシャル広告、リワード広告を表示する場合があります。
 
-## Contact
+リワード広告は任意で視聴する広告であり、視聴により追加の問題を利用できる場合があります。
 
-For questions about this privacy policy, contact:
+Google Mobile Ads では、広告配信、広告効果測定、不正防止などのために、端末情報、広告識別子、利用状況に関する情報が利用される場合があります。これらの情報の取り扱いは、Google のポリシーに従って管理されます。
+
+## アプリ内課金について
+
+本アプリでは、非消耗型のアプリ内課金により、全問題の利用、広告非表示、詳細解説、選択肢ごとの解説、苦手問題モードなどの機能を提供する場合があります。
+
+購入処理は Apple の仕組みを通じて行われ、購入状態の管理には RevenueCat を利用します。RevenueCat では、購入状態の確認、復元、課金機能の提供に必要な識別子や購入情報が取り扱われる場合があります。
+
+## 第三者サービス
+
+本アプリでは、広告配信、課金管理、品質改善のために、以下の第三者サービスを利用する場合があります。各サービスで取り扱われる情報は、それぞれのプライバシーポリシーに従って管理されます。
+
+- Google Mobile Ads
+  - Google プライバシーポリシー: https://policies.google.com/privacy
+  - Google 広告に関する説明: https://policies.google.com/technologies/ads
+- RevenueCat
+  - RevenueCat Privacy Policy: https://www.revenuecat.com/privacy/
+- Apple が提供する App Store、アプリ内課金、クラッシュログ、診断関連サービス
+  - Apple プライバシーポリシー: https://www.apple.com/legal/privacy/
+
+## 外部送信
+
+広告配信、課金管理、クラッシュ解析、品質改善のため、第三者サービスに端末情報、広告識別子、購入情報、クラッシュ情報、診断情報などが送信される場合があります。
+
+本アプリは、利用者が入力した氏名、住所、電話番号、メールアドレス、連絡先、正確な位置情報を独自に収集して外部送信する機能を持ちません。
+
+## お問い合わせ
+
+本ポリシーに関するお問い合わせは、以下までお願いいたします。
 
 support@passmate.jp
 
-## Changes
+## 免責
 
-This policy may be updated when app features or third-party services change.
+本アプリは、情報処理推進機構（IPA）が提供、公認、監修するアプリではありません。
+
+本アプリの問題および解説は、公開されている試験概要、試験要綱、シラバス、出題範囲を参考に、スマホ学習向けに独自作成したものです。公式問題、公開問題、サンプル問題、公式教材本文をそのまま収録しているものではありません。
+
+## 改定
+
+本ポリシーは、アプリの機能変更、利用する第三者サービスの変更、法令やストア要件の変更などに応じて改定する場合があります。
