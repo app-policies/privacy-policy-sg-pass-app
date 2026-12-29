@@ -6,6 +6,14 @@ permalink: /support.html
 
 # セキュマネPass サポート
 
+## Android版5.0.0
+
+購入状態が反映されないときは、購入時のGoogleアカウントでGoogle Playにログインしていることを確認し、アプリの設定から購入情報を復元してください。月額の管理・解約は[Google Playの定期購入](https://play.google.com/store/account/subscriptions)で行えます。
+
+[Android版利用規約](https://app-policies.github.io/privacy-policy-sg-pass-app/android-terms.html) ・ [プライバシーポリシー](https://app-policies.github.io/privacy-policy-sg-pass-app/)
+
+## iPhone版
+
 iPhoneでお使いのアプリのバージョンに合わせてご覧ください。
 
 ## プレミアムを購入したい
